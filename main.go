@@ -49,7 +49,7 @@ func main() {
 	var member bool
 	var hariLibur bool
 
-	fmt.Println("Challenge | Studi Kasus Sistem Tarif Parkir")
+	fmt.Println("Challenge | Studi Kasus Sistem Tarif Parkir\n")
 
 	// Contoh penggunaan fungsi kalkulasiTarifParkir dengan soal:
 	// Seseorang parkir selama 4 jam, bukan member, dan bukan hari libur. Berapa tarif parkir totalnya?
@@ -57,12 +57,12 @@ func main() {
 	member = false
 	hariLibur = false
 	biaya := kalkulasiTarifParkir(durasiParkir, member, hariLibur)
-	fmt.Printf("\nDurasi: %d jam, Member: %t, Hari Libur: %t => Biaya Parkir: Rp%d\n", durasiParkir, member, hariLibur, biaya) // Output: Rp9000
+	fmt.Printf("Durasi: %d jam, Member: %t, Hari Libur: %t => Biaya Parkir: Rp%d\n", durasiParkir, member, hariLibur, biaya) // Output: Rp9000
 
 	// Seseorang parkir selama 2 jam, member, tetapi hari libur. Berapa total biaya akhirnya?
 	durasiParkir = 2
 	member = true
 	hariLibur = true
 	biaya = kalkulasiTarifParkir(durasiParkir, member, hariLibur)
-	fmt.Printf("\nDurasi: %d jam, Member: %t, Hari Libur: %t => Biaya Parkir: Rp%d\n", durasiParkir, member, hariLibur, biaya) // Output: Rp5500
+	fmt.Printf("Durasi: %d jam, Member: %t, Hari Libur: %t => Biaya Parkir: Rp%d\n", durasiParkir, member, hariLibur, biaya) // Output: Rp5500
 }
