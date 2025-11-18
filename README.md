@@ -35,9 +35,11 @@ Durasi: 2 jam, Member: true, Hari Libur: true => Biaya Parkir: Rp5500
 ## 💡 Contoh Penggunaan
 
 **Case 1**: Parkir 4 jam, bukan member, bukan hari libur
+
 - Tarif: Rp5.000 + (2 × Rp2.000) = **Rp9.000**
 
 **Case 2**: Parkir 2 jam, member, hari libur
+
 - Tarif: Rp5.000 × 50% + Rp3.000 = **Rp5.500**
 
 ## 🛠️ Teknologi
